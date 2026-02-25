@@ -1,0 +1,24 @@
+{
+  "name": "giga-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts ImproveAsYouGo out/improve.mp4",
+    "render:webm": "remotion render src/index.ts ImproveAsYouGo out/improve.webm --codec=vp8",
+    "render:voice": "remotion render src/index.ts LiveCallIntelligence out/voice.mp4",
+    "install:fonts": "remotion add @remotion/google-fonts"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "@remotion/google-fonts": "^4.0.0",
+    "remotion": "^4.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "typescript": "^5.0.0"
+  }
+}
